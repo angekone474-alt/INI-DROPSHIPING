@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        
+  </style>
+</head>
+<body>
+
+ 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DIWIZ - Offres Spéciales</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #04046370;
+    }
+
+    h2 {
+      color: #002f71bc;
+      margin-top: 100px;
+      text-align: center;
+      border-bottom: solid #062b90d8;
+      display: inline-block;
+      padding-bottom:5px;
+    }
+
+    .category {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .cards-container {  
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: rgb(193, 126, 202);
+      width: 280px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+      position: relative;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .offer-badge {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      background: linear-gradient(90deg, #00c853, #0091ea);
+      color: white;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(6, 11, 173, 0.553);
+    }
+
+    .card-content {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card-content h3 {
+      color: #1c0652cc;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: #007bff;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: #ffffff;
+      font-size: 14px;
+      margin-left: 8px;
+    }
+
+    .btn {
+      display: inline-block;     
+      margin-top: 15px;  
+      padding: 10px 25px;
+      background: linear-gradient(90deg, #007bff, #00d4ff);
+      color: rgb(255, 255, 255);
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: linear-gradient(90deg, #0056b3, #0099cc);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .cards-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style> 
+</head>
+<body>
+
+  <h1>🔥Offres Spéciales DIWIZ🔥</h1>
+
+  <!-- ======= Catégorie 1 : Électronique ======= -->
+  <div class="category">
+    <h2>Électronique</h2>
+    <div class="cards-container">
+      <div class="card">
+        <div class="offer-badge">-30%</div>
+        <img src="images (4).jpg" alt="Casque Audio">
+        <div class="card-content">
+          <h3>Casque Bluetooth</h3>
+          <p class="price">35 000 CFA <span class="old-price">50 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">Promo -30</div>
+        <img src="téléchargement (12).jpg" alt="Ordinateur Portable">
+        <div class="card-content">
+          <h3>Ordinateur Portable</h3>
+          <p class="price">520 000 CFA <span class="old-price">650 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">-20%</div>
+        <img src="téléchargement.jpg" alt="Téléphone">
+        <div class="card-content">
+          <h3>iphone 17 pro max</h3>
+          <p class="price">960 000 CFA <span class="old-price">1 200.000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+  </div>
+  
+
+  <!-- ======= Catégorie 2 : Mode ======= -->
+  <div class="category">
+    <h2>Mode</h2>
+    <div class="cards-container">
+      <div class="card">
+        <div class="offer-badge">-25%</div>
+        <img src="images (3).jpg" alt="Chaussures">
+        <div class="card-content">
+          <h3>Chaussures de sport</h3>
+          <p class="price">25 000 CFA <span class="old-price">30 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">Nouveau</div>
+        <img src="images (2).jpg" alt="T-shirt">
+        <div class="card-content">
+          <h3>T-shirt Premium</h3>
+          <p class="price">15 000 CFA</p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">-15%</div>
+        <img src="téléchargement (1).jpg" alt="Montre">
+        <div class="card-content">
+          <h3>Montre élégante</h3>
+          <p class="price">45 000 CFA <span class="old-price">53 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= Catégorie 3 : Accessoires ======= -->
+  <div class="category">
+    <h2>Accessoires</h2>
+    <div class="cards-container">
+      <div class="card">
+        <div class="offer-badge">-40%</div>
+        <img src="images.jpg" alt="Sac à main">
+        <div class="card-content">
+          <h3>Sac à main</h3>
+          <p class="price">36 000 CFA <span class="old-price">60 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>https
+      </div>
+      <div class="card">
+        <div class="offer-badge">Promo</div>
+        <img src="téléchargement (11).jpg" alt="Lunettes">
+        <div class="card-content">
+          <h3>Lunettes de soleil</h3>
+          <p class="price">9 000 CFA</p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">-10%</div>
+        <img src="téléchargement (10).jpg" alt="Ceinture">
+        <div class="card-content">
+          <h3>Ceinture en cuir</h3>
+          <p class="price">12 000 CFA <span class="old-price">13 500 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= Catégorie 4 : Maison ======= -->
+  <div class="category">
+    <h2>Maison</h2>
+    <div class="cards-container">
+      <div class="card">
+        <div class="offer-badge">-20%</div>
+        <img src="téléchargement (9).jpg" alt="Lampe">
+        <div class="card-content">
+          <h3>Lampe LED</h3>
+          <p class="price">14 000 CFA <span class="old-price">18 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">Promo</div>
+        <img src="téléchargement (8).jpg" alt="Canapé">
+        <div class="card-content">
+          <h3>Canapé moderne</h3>
+          <p class="price">400 000 CFA</p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">-25%</div>
+        <img src="téléchargement (7).jpg" alt="Horloge murale">
+        <div class="card-content">
+          <h3>Horloge murale</h3>
+          <p class="price">45 000 CFA <span class="old-price">60 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+    </div>
+      </div>
+  
+  <!-- ======= Catégorie 5 : Beauté ======= -->
+  <div class="category">
+    <h2>Beauté</h2>
+    <div class="cards-container">
+      <div class="card">
+        <div class="offer-badge">-30%</div>
+        <img src="téléchargement (6).jpg" alt="Parfum">
+        <div class="card-content">
+          <h3>Parfum Deluxe</h3>
+          <p class="price">26 000 CFA <span class="old-price">40 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">Nouveau</div>
+        <img src="téléchargement (5).jpg" alt="Maquillage">
+        <div class="card-content">
+          <h3>Kit de maquillage</h3>
+          <p class="price">80 000 CFA</p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">-10%</div>
+        <img src="téléchargement (4).jpg" alt="Crème visage">
+        <div class="card-content">
+          <h3>Crème hydratante</h3>
+          <p class="price">8 000 CFA <span class="old-price">9 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= Catégorie 6 : Gadgets ======= -->
+  <div class="category">
+    <h2>Gadgets</h2>
+    <div class="cards-container">
+      <div class="card">
+        <div class="offer-badge">-50%</div>
+        <img src="téléchargement (2).jpg" alt="Drone">
+        <div class="card-content">
+          <h3>Mini Drone</h3>
+          <p class="price">750 000 CFA <span class="old-price">1 500.000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">Nouveau</div>
+        <img src="téléchargement (1).jpg" alt="Montre connectée">
+        <div class="card-content">
+          <h3>Montre connectée</h3>
+          <p class="price">250 000 CFA</p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="offer-badge">-35%</div>
+        <img src="téléchargement (3).jpg" alt="Caméra">
+        <div class="card-content">
+          <h3>Caméra HD</h3>
+          <p class="price">721 500 CFA <span class="old-price">1 110 000 CFA</span></p>
+          <a href="#" class="btn">Acheter</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+</body>
+</html>
